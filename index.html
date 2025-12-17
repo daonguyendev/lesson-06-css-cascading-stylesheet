@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Blog UI</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        border: 1px solid black;
+        width: 80vw;
+        height: 100vh;
+        margin: auto;
+      }
+
+      nav {
+        border: 1px solid black;
+        height: 3.3vh;
+        display: block;
+      }
+
+      .left-nav {
+        display: inline-block;
+        width: 17vw;
+      }
+
+      .nav-icon {
+        border: 1px solid black;
+        padding: 12px;
+        margin: 0 -2px;
+      }
+
+      .right-nav {
+        display: inline-block;
+        width: 18.5vw;
+        position: absolute;
+        right: 7.5vw;
+      }
+
+      header {
+        border: 1px solid black;
+        height: 10vh;
+      }
+
+      menu {
+        border: 1px solid black;
+        height: 4vh;
+      }
+
+      .carousel {
+        border: 1px solid black;
+        height: 50vh;
+      }
+
+      main {
+        border: 1px solid black;
+        height: 15vh;
+      }
+
+      footer {
+        border: 1px solid black;
+        height: 18vh;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <div class="left-nav">
+            <i class="fa-solid fa-house nav-icon"></i>
+            <i class="fa-solid fa-user nav-icon"></i>
+            <i class="fa-solid fa-arrow-right-to-bracket nav-icon"></i>
+        </div>
+        <div class="right-nav">
+            <i class="fa-brands fa-facebook-f nav-icon"></i>
+            <i class="fa-brands fa-youtube nav-icon"></i>
+            <i class="fa-brands fa-linkedin-in nav-icon"></i>
+        </div>
+      </nav>
+      <header>Header</header>
+      <menu>Menu</menu>
+      <div class="carousel">Carousel</div>
+      <main>Main</main>
+      <footer>Footer</footer>
+    </div>
+  </body>
+</html>
